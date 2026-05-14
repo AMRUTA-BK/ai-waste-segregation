@@ -1,27 +1,45 @@
-# AI Powered Waste Segregation and Monitoring System
+# AI Waste Segregation System
 
-This project uses YOLOv8 deep learning model trained on the TACO dataset 
-to detect and classify waste into categories:
+An AI-powered smart waste management system that detects and classifies waste using the YOLOv8 deep learning model trained on the TACO dataset.
 
-- Organic
-- Recyclable
-- Other/Landfill
+The project also integrates IoT-based smart bin monitoring using ultrasonic sensors to monitor bin levels and provide overflow alerts.
 
-It also integrates IoT-based smart bin monitoring using ultrasonic sensors.
+## Waste Categories
+
+- Organic Waste
+- Recyclable Waste
+- Other / Landfill Waste
 
 ## Features
-- Waste detection using YOLOv8
-- Streamlit-based web interface
-- Smart bin overflow alert system (Arduino + HC-SR04)
+
+- Real-time waste detection using YOLOv8
+- Streamlit-based interactive web application
+- Smart bin overflow monitoring system
+- Ultrasonic sensor integration using Arduino
+- AI-assisted waste segregation
 
 ## Tech Stack
-- Python, YOLOv8, Streamlit
-- Arduino Uno, Ultrasonic Sensor
-- TACO Dataset
 
-## How to Run
+### Software
+- Python
+- YOLOv8
+- Streamlit
+- OpenCV
 
-1. Install requirements:
+### Hardware
+- Arduino Uno
+- HC-SR04 Ultrasonic Sensor
 
-```bash
-pip install -r requirements.txt
+## Project Structure
+
+```text
+AI_WASTE_PROJECT/
+│
+├── app.py
+├── prepare_data.py
+├── requirements.txt
+├── README.md
+├── best.pt
+├── taco_yolov8/
+├── images/
+└── downloads/
