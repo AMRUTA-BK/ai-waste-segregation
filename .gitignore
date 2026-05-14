@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Dataset/downloads
+downloads/
+
+# Zip files
+*.zip
+
+# Optional large image datasets
+images/
+
+# Environment variables
+.env
